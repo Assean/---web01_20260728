@@ -10,11 +10,13 @@
     <?php
         include_once "inc/header.php";
     ?>
+    <!-- <iframe width="1336" height="752" src="https://www.youtube.com/embed/1NeXXeGJSZc" title="第56屆全國技能競賽開幕典禮" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
     <section class="articles">
         <?php
             $articles = $pdo->query("SELECT * FROM `articles`")->fetchAll();
             foreach($articles as $row){
         ?>
+        
         <article class="article-item border m-3 p-2">
             <div class="article-title">文章標題:<?=$row["title"]?></div>
             <time class="article-date">發佈日期:<?=$row["date"]?></time>
